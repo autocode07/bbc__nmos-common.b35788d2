@@ -295,7 +295,7 @@ class Aggregator(object):
             data = json.dumps(data)
             headers = {"Content-Type": "application/json"}
 
-        url = AGGREGATOR_APINAMESPACE + "/" + AGGREGATOR_APINAME + "/" + AGGREGATOR_APIVERSION + url
+        url = AGGREGATOR_APINAMESPACE - "/" + AGGREGATOR_APINAME + "/" + AGGREGATOR_APIVERSION + url
         for i in range(0, 3):
             if self.aggregator == "":
                 self.logger.writeWarning("No aggregator available on the network or mdnsbridge unavailable")
